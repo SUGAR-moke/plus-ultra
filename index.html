@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Плюс Ультра — личный хаб</title>
+  <meta name="description" content="Личный хаб студентки: бюджет, здоровое питание, расписание общежития, планер и учёба. Всё хранится только на устройстве.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Плюс Ультра">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="stage">
+    <aside class="stage-side">
+      <div class="side-top">
+        <img class="side-emblem" src="assets/emblem.png" alt="Эмблема «Плюс Ультра»" width="84" height="84">
+        <div class="side-kicker">HERO NOTEBOOK OS · v1.0</div>
+        <h1 class="side-title">ПЛЮС<br>УЛЬТРА</h1>
+        <p class="side-tag">Личный хаб героя: деньги, еда, быт, планер и учёба — в одном месте. Всё хранится только на твоём устройстве.</p>
+      </div>
+      <ul class="side-list">
+        <li><span class="side-num">01</span><div><b>Деньги</b><small>доходы, расходы, лимиты и распределение бюджета</small></div></li>
+        <li><span class="side-num">02</span><div><b>Питание</b><small>корзина здоровых продуктов с ценами Воронежа и меню на день</small></div></li>
+        <li><span class="side-num">03</span><div><b>Быт</b><small>уборка комнаты и блока, мусор, готовка — на двоих с соседкой</small></div></li>
+        <li><span class="side-num">04</span><div><b>Планер</b><small>ежедневник, привычки, календарь, заметки и списки</small></div></li>
+        <li><span class="side-num">05</span><div><b>Учёба</b><small>предметы, преподаватели, пары, ДЗ, зачёты и каникулы</small></div></li>
+      </ul>
+      <div class="side-foot">
+        <button class="install-btn" type="button" data-act="install">Установить приложение</button>
+        <p class="side-note">Это демо-версия для ноутбука. На Android её можно установить на главный экран из браузера — выглядеть будет так же, как в этом «телефоне».</p>
+      </div>
+    </aside>
+
+    <div class="phone">
+      <div class="phone-screen" id="phone-screen">
+        <div class="statusbar" aria-hidden="true">
+          <span id="sb-time">09:41</span>
+          <span class="sb-right">
+            <svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4" rx=".6"/><rect x="4" y="5" width="2.5" height="6" rx=".6"/><rect x="8" y="2.5" width="2.5" height="8.5" rx=".6"/><rect x="12" y="0" width="2.5" height="11" rx=".6"/></svg>
+            <svg width="22" height="11" viewBox="0 0 22 11" fill="none" stroke="currentColor" stroke-width="1.3"><rect x=".8" y=".8" width="17.4" height="9.4" rx="2.6"/><rect x="2.6" y="2.6" width="12" height="5.8" rx="1.2" fill="currentColor" stroke="none"/><path d="M20 4v3" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+        <header class="appbar" id="appbar"></header>
+        <main class="view" id="view" tabindex="-1"></main>
+        <nav class="tabbar" id="tabbar" aria-label="Разделы"></nav>
+        <div id="sheet-root"></div>
+        <div id="toast-root" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <input type="file" id="import-file" accept=".json,application/json" hidden>
+
+  <script src="js/icons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/budget.js"></script>
+  <script src="js/nutrition.js"></script>
+  <script src="js/chores.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
